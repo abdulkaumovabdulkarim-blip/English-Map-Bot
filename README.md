@@ -3,7 +3,7 @@
 A sophisticated, live Telegram bot designed to provide a comprehensive roadmap for English language learners. This project integrates modern AI tools with structured learning paths to help users master vocabulary and grammar.
 
 ## 🚀 Live Demo
-Find the bot on Telegram: [@EnglishMapBot](https://t.me/EnglishMapBot) *(Replace with actual link)*
+Find the bot on Telegram: [@EnglishMapBot](https://t.me/Englishmapbot)
 
 ## 🛠 Features & Capabilities
 The bot provides an interactive suite of tools for academic and casual learners:
