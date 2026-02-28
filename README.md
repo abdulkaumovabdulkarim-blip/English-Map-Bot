@@ -8,6 +8,10 @@ Find the bot on Telegram: [@EnglishMapBot](https://t.me/Englishmapbot)
 ## 🛠 Features & Capabilities
 The bot provides an interactive suite of tools for academic and casual learners:
 
+## Model Transition:
+* **Phase 1 (Prototyping):** Initially utilized ChatGPT to scaffold the basic bot structure and command handlers.
+* **Phase 2 (Optimization):** Shifted to Gemini (Gemini 3 Flash/Pro) for deep logic refinement. Gemini’s specialized performance in programming tasks allowed for better handling of the complex Aiogram 3.0 syntax and more accurate API integrations.
+
 * **AI Grammar Checker:** Powered by **Gemini AI** to analyze and provide feedback on text structures.
 * **Vocabulary Management:** Users can save, practice, delete, and share personalized word lists.
 * **Level Assessment:** A `/test` command to help users determine their current English proficiency.
