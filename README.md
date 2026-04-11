@@ -1,6 +1,6 @@
 ---
-## 🖼️ Python Project Ideas
-![Projects Preview](english_map_logo (1).png)
+# 🖼️ English Map bot Logo
+(english_map_logo (1).png)
 ---
 # English Map Bot 🤖 🗺️
 
