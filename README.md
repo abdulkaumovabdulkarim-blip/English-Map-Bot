@@ -1,6 +1,6 @@
 ---
 # 🖼️ English Map bot Logo
-(english_map_logo (1).png)
+(english_map_logo (1).jpg)
 ---
 # English Map Bot 🤖 🗺️
 
