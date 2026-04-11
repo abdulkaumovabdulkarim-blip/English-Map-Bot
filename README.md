@@ -1,7 +1,3 @@
----
-# 🖼️ English Map bot Logo
-![](english_map_logo.jpg)
----
 # English Map Bot 🤖 🗺️
 
 A sophisticated, live Telegram bot designed to provide a comprehensive roadmap for English language learners. This project integrates modern AI tools with structured learning paths to help users master vocabulary and grammar.
