@@ -40,4 +40,5 @@ This project was built using a **Human-in-the-loop AI development model**.
 | `/test` | Check your English level |
 | `/help` | Detailed instruction menu |
 
+
 **Note:** Please be aware that the current codebase for English Map Bot contains some unfinished sections. This is because my studies began during development, which prevented me from finalizing everything. Additionally, please keep in mind that this project was developed entirely using AI-generated code.
